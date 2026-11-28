@@ -20,6 +20,7 @@ void empty_value(string country = "no_country");
 int calc (int num1, int num2, string oper);
 void change_num (int &num, int change);
 void swaps_values (int &num1, int &num2);
+pr_arry(int my_arry[6]);
 
 
 void code_parts(int part_num, bool is_true)
@@ -97,6 +98,13 @@ void code_parts(int part_num, bool is_true)
                 break;
             }
 
+            case 5:
+            {
+                int my_arry = {1, 2, 3, 6, 7, 8};
+                int len = sizeof(my_arry) / sizeof(my_arry[0]);
+                pr_arry(my_arry[6]);
+            }
+
             default :
             {
                 cout << "Part " << part_num << " not founded.";
@@ -159,4 +167,12 @@ void swaps_values (int &num1, int &num2)
 
     num1 = num2;
     num2 = var;
+}
+
+void pr_arry(int my_arry[6])
+{
+    for (int i = 0; i < 6; i++)
+    {
+        cout << "Number(" << i + 1 << "): " << my_arry[i] << endl;
+    }
 }
